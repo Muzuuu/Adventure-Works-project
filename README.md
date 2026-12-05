@@ -53,3 +53,37 @@ The SQL script includes:
 ## Author
 
 Muzammil
+
+## Dashboard Screenshots
+
+### Excel Dashboard
+
+![Excel Dashboard](excel%20dashboard.png)
+
+### Tableau Dashboards
+
+#### Tableau Overview Dashboard
+
+![Tableau Overview Dashboard](tablue%20dashboard.jpg)
+
+#### Tableau Sales Dashboard
+
+![Tableau Sales Dashboard](tablue%20sales%20dashboard.jpg)
+
+#### Tableau Profit Dashboard
+
+![Tableau Profit Dashboard](tablue%20profit%20dashboard.jpg)
+
+#### Tableau Customer Dashboard
+
+![Tableau Customer Dashboard](tablue%20customer%20dashboard.jpg)
+
+### Power BI Dashboards
+
+#### Power BI Sales Dashboard
+
+![Power BI Sales Dashboard](power%20bi%20sales%20dashboard.png)
+
+#### Power BI Profit Dashboard
+
+![Power BI Profit Dashboard](power%20bi%20profit%20dashboard.png)
